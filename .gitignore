@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp.*
+
+# Build and test output
+dist/
+build/
+coverage/
+.cache/
+.temp/
+tmp/
+playwright-report/
+test-results/
+screenshots/
+
+# Logs and runtime files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Python local cache or virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Office and backup files
+~$*
+*.bak
